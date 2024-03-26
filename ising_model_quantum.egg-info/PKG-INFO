@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: ising-model-quantum
+Version: 0.1.0
+Summary: Transverse-field Ising model energy on small spin chains
+Author: Contributors
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: pytest-cov>=4.1; extra == "dev"
+Dynamic: license-file
+
+# Ising Model Quantum
+
+Diagonalizes a small transverse-field Ising Hamiltonian and reports ground-state energy.
+
+## Quick start
+
+```bash
+pip install -e ".[dev]"
+pytest
+```
