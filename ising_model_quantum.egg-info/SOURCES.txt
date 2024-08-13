@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+ising_model_quantum.egg-info/PKG-INFO
+ising_model_quantum.egg-info/SOURCES.txt
+ising_model_quantum.egg-info/dependency_links.txt
+ising_model_quantum.egg-info/requires.txt
+ising_model_quantum.egg-info/top_level.txt
+isingquantum/__init__.py
+isingquantum/core.py
+tests/test_isingquantum.py
